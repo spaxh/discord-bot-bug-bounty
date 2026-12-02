@@ -1,0 +1,88 @@
+name: 🐞 Erro simples
+description: Algo que não funciona como deveria no bot, no site ou no servidor (sem risco de segurança).
+title: "[Erro] "
+labels: ["erro-simples", "nova"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar! Erros aceitos ganham a tag **Bug Bounty** no Discord.
+
+        > ⚠️ **Falha de segurança não vai aqui.** Se o erro deixa alguém fazer o que não devia (pegar moedas, cargos, dados, virar admin...), use o [relato privado](../../security/advisories/new) ou o botão **🛡️ Falha de segurança** no Discord.
+  - type: input
+    id: discord
+    attributes:
+      label: Seu usuário do Discord
+      description: Para entregarmos a tag. Ex.: fulano
+      placeholder: seu.usuario
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde aconteceu
+      options:
+        - Bot (comando, botão, painel)
+        - Site
+        - Servidor do Discord (canal, cargo, permissão)
+        - Outro
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Comando, página ou canal
+      placeholder: "ex.: /familia, página /compras, canal #chat-geral"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Explique o erro
+      description: O que aconteceu? O que deveria ter acontecido?
+      placeholder: Ao clicar em "Membros" no painel da família, aparece "Algo deu errado" em vez da lista.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como fazer o erro acontecer
+      description: Passo a passo, do começo ao fim, para a equipe ver o mesmo erro.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Demonstração
+      description: Arraste aqui um print ou vídeo do erro (ou cole o link). Esconda dados de outras pessoas.
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Quando aconteceu
+      placeholder: "ex.: hoje às 19h; sempre que tento"
+  - type: dropdown
+    id: device
+    attributes:
+      label: Aparelho
+      options:
+        - Computador (app do Discord)
+        - Computador (navegador)
+        - Celular (app do Discord)
+        - Celular (navegador)
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Confirmo que
+      options:
+        - label: Li as [regras do programa](../../#regras).
+          required: true
+        - label: Não é uma falha de segurança (se for, usei o relato privado).
+          required: true
+        - label: A demonstração não mostra dados de outras pessoas.
+          required: true

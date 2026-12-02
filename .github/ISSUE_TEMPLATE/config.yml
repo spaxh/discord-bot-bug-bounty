@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🛡️ Falha de segurança (privado)
+    url: https://github.com/spaxh/discord-bot-bug-bounty/security/advisories/new
+    about: Falhas de segurança são relatadas em particular. Nunca em issue pública.
+  - name: 💬 Denunciar pelo Discord
+    url: https://discord.gg/one
+    about: No canal 🐛・bug-bounty, botões "Erro simples" e "Falha de segurança".
+  - name: ❓ Dúvidas sobre o programa
+    url: https://discord.gg/one
+    about: Abra um ticket no Discord.
